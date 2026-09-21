@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 
+import '/flutter_flow/flutter_flow_util.dart';
 import 'api_manager.dart';
 
 export 'api_manager.dart' show ApiCallResponse;
@@ -25,6 +26,21 @@ class BuscaCepCall {
       alwaysAllowBody: false,
     );
   }
+
+  static String? logradouro(dynamic response) =>
+      castToType<String>(getJsonField(
+        response,
+        r'''$.logradouro''',
+      ));
+  static String? complemento(dynamic response) =>
+      castToType<String>(getJsonField(
+        response,
+        r'''$.complemento''',
+      ));
+  static String? bairro(dynamic response) => castToType<String>(getJsonField(
+        response,
+        r'''$.bairro''',
+      ));
 }
 
 class ApiPagingParams {

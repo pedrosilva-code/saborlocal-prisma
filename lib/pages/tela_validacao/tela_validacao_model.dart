@@ -1,8 +1,9 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'email_verification_widget.dart' show EmailVerificationWidget;
+import '/index.dart';
+import 'tela_validacao_widget.dart' show TelaValidacaoWidget;
 import 'package:flutter/material.dart';
 
-class EmailVerificationModel extends FlutterFlowModel<EmailVerificationWidget> {
+class TelaValidacaoModel extends FlutterFlowModel<TelaValidacaoWidget> {
   ///  State fields for stateful widgets in this page.
 
   // State field(s) for PinCode widget.

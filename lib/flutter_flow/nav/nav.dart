@@ -36,14 +36,14 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       errorBuilder: (context, state) => appStateNotifier.showSplashImage
           ? Builder(
               builder: (context) => Container(
-                color: Color(0x00070707),
+                color: Colors.transparent,
                 child: Image.asset(
-                  'assets/images/Splash.png',
+                  'assets/images/iPhone_14_&_15_Pro_Max_-_1.png',
                   fit: BoxFit.cover,
                 ),
               ),
             )
-          : HomePageWidget(),
+          : PaginaPrincipalWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
@@ -51,34 +51,34 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           builder: (context, _) => appStateNotifier.showSplashImage
               ? Builder(
                   builder: (context) => Container(
-                    color: Color(0x00070707),
+                    color: Colors.transparent,
                     child: Image.asset(
-                      'assets/images/Splash.png',
+                      'assets/images/iPhone_14_&_15_Pro_Max_-_1.png',
                       fit: BoxFit.cover,
                     ),
                   ),
                 )
-              : HomePageWidget(),
+              : PaginaPrincipalWidget(),
         ),
         FFRoute(
-          name: HomePageWidget.routeName,
-          path: HomePageWidget.routePath,
-          builder: (context, params) => HomePageWidget(
-            images: params.getParam(
-              'images',
-              ParamType.FFUploadedFile,
-            ),
-          ),
+          name: PaginaPrincipalWidget.routeName,
+          path: PaginaPrincipalWidget.routePath,
+          builder: (context, params) => PaginaPrincipalWidget(),
         ),
         FFRoute(
-          name: CadastroPageWidget.routeName,
-          path: CadastroPageWidget.routePath,
-          builder: (context, params) => CadastroPageWidget(),
+          name: TelaCadastroWidget.routeName,
+          path: TelaCadastroWidget.routePath,
+          builder: (context, params) => TelaCadastroWidget(),
         ),
         FFRoute(
-          name: EmailVerificationWidget.routeName,
-          path: EmailVerificationWidget.routePath,
-          builder: (context, params) => EmailVerificationWidget(),
+          name: TelaValidacaoWidget.routeName,
+          path: TelaValidacaoWidget.routePath,
+          builder: (context, params) => TelaValidacaoWidget(),
+        ),
+        FFRoute(
+          name: TelaEnderecoWidget.routeName,
+          path: TelaEnderecoWidget.routePath,
+          builder: (context, params) => TelaEnderecoWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );

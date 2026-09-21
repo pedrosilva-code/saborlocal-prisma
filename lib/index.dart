@@ -1,5 +1,7 @@
 // Export pages
-export '/pages/home_page/home_page_widget.dart' show HomePageWidget;
-export '/pages/cadastro_page/cadastro_page_widget.dart' show CadastroPageWidget;
-export '/pages/email_verification/email_verification_widget.dart'
-    show EmailVerificationWidget;
+export '/pages/pagina_principal/pagina_principal_widget.dart'
+    show PaginaPrincipalWidget;
+export '/pages/tela_cadastro/tela_cadastro_widget.dart' show TelaCadastroWidget;
+export '/pages/tela_validacao/tela_validacao_widget.dart'
+    show TelaValidacaoWidget;
+export '/pages/tela_endereco/tela_endereco_widget.dart' show TelaEnderecoWidget;
