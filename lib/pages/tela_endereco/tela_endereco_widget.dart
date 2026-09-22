@@ -349,15 +349,6 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                                     ''),
                                               )!;
                                             });
-                                            safeSetState(() {
-                                              _model.textFieldComplementoTextController2
-                                                      ?.text =
-                                                  BuscaCepCall.complemento(
-                                                (_model.apiResult7n7
-                                                        ?.jsonBody ??
-                                                    ''),
-                                              )!;
-                                            });
                                             ScaffoldMessenger.of(context)
                                                 .showSnackBar(
                                               SnackBar(
@@ -603,7 +594,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                         labelStyle: FlutterFlowTheme.of(context)
                                             .labelMedium
                                             .override(
-                                              font: GoogleFonts.inter(
+                                              font: GoogleFonts.roboto(
                                                 fontWeight:
                                                     FlutterFlowTheme.of(context)
                                                         .labelMedium
@@ -695,7 +686,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                       style: FlutterFlowTheme.of(context)
                                           .bodyMedium
                                           .override(
-                                            font: GoogleFonts.inter(
+                                            font: GoogleFonts.roboto(
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyMedium
@@ -790,7 +781,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                         labelStyle: FlutterFlowTheme.of(context)
                                             .labelMedium
                                             .override(
-                                              font: GoogleFonts.inter(
+                                              font: GoogleFonts.roboto(
                                                 fontWeight:
                                                     FlutterFlowTheme.of(context)
                                                         .labelMedium
@@ -882,7 +873,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                       style: FlutterFlowTheme.of(context)
                                           .bodyMedium
                                           .override(
-                                            font: GoogleFonts.inter(
+                                            font: GoogleFonts.roboto(
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyMedium
@@ -979,7 +970,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                         labelStyle: FlutterFlowTheme.of(context)
                                             .labelMedium
                                             .override(
-                                              font: GoogleFonts.inter(
+                                              font: GoogleFonts.roboto(
                                                 fontWeight:
                                                     FlutterFlowTheme.of(context)
                                                         .labelMedium
@@ -1071,7 +1062,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                       style: FlutterFlowTheme.of(context)
                                           .bodyMedium
                                           .override(
-                                            font: GoogleFonts.inter(
+                                            font: GoogleFonts.roboto(
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyMedium
@@ -1168,7 +1159,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                         labelStyle: FlutterFlowTheme.of(context)
                                             .labelMedium
                                             .override(
-                                              font: GoogleFonts.inter(
+                                              font: GoogleFonts.roboto(
                                                 fontWeight:
                                                     FlutterFlowTheme.of(context)
                                                         .labelMedium
@@ -1260,7 +1251,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                       style: FlutterFlowTheme.of(context)
                                           .bodyMedium
                                           .override(
-                                            font: GoogleFonts.inter(
+                                            font: GoogleFonts.roboto(
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyMedium
@@ -1282,7 +1273,6 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                                     .bodyMedium
                                                     .fontStyle,
                                           ),
-                                      keyboardType: TextInputType.number,
                                       cursorColor: Colors.white,
                                       enableInteractiveSelection: true,
                                       validator: _model
@@ -1299,8 +1289,6 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                                       TextCapitalization.none),
                                             );
                                           }),
-                                        FilteringTextInputFormatter.allow(
-                                            RegExp('[0-9]'))
                                       ],
                                     ),
                                   ),
@@ -1357,7 +1345,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                         labelStyle: FlutterFlowTheme.of(context)
                                             .labelMedium
                                             .override(
-                                              font: GoogleFonts.inter(
+                                              font: GoogleFonts.roboto(
                                                 fontWeight:
                                                     FlutterFlowTheme.of(context)
                                                         .labelMedium
@@ -1449,7 +1437,7 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                       style: FlutterFlowTheme.of(context)
                                           .bodyMedium
                                           .override(
-                                            font: GoogleFonts.inter(
+                                            font: GoogleFonts.roboto(
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyMedium
@@ -1471,7 +1459,6 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                                     .bodyMedium
                                                     .fontStyle,
                                           ),
-                                      keyboardType: TextInputType.number,
                                       cursorColor: Colors.white,
                                       enableInteractiveSelection: true,
                                       validator: _model
@@ -1488,8 +1475,6 @@ class _TelaEnderecoWidgetState extends State<TelaEnderecoWidget> {
                                                       TextCapitalization.none),
                                             );
                                           }),
-                                        FilteringTextInputFormatter.allow(
-                                            RegExp('[0-9]'))
                                       ],
                                     ),
                                   ),

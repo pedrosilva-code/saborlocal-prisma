@@ -244,7 +244,7 @@ class _TelaValidacaoWidgetState extends State<TelaValidacaoWidget> {
                         length: 6,
                         textStyle:
                             FlutterFlowTheme.of(context).bodyLarge.override(
-                                  font: GoogleFonts.inter(
+                                  font: GoogleFonts.roboto(
                                     fontWeight: FlutterFlowTheme.of(context)
                                         .bodyLarge
                                         .fontWeight,

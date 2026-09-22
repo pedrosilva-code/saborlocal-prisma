@@ -32,11 +32,6 @@ class BuscaCepCall {
         response,
         r'''$.logradouro''',
       ));
-  static String? complemento(dynamic response) =>
-      castToType<String>(getJsonField(
-        response,
-        r'''$.complemento''',
-      ));
   static String? bairro(dynamic response) => castToType<String>(getJsonField(
         response,
         r'''$.bairro''',
