@@ -4,6 +4,14 @@ Aplicativo para consultar um cardápio de culinária mineira e fazer pedidos. De
 
 Esta exportação do FlutterFlow contém o código Flutter do aplicativo do cliente, na versão `1.0.12+12`. O projeto também tem documentação de um painel administrativo para gestão de papéis, colaboradores e produtos. O painel fica fora desta exportação.
 
+## Telas do aplicativo
+
+Protótipos da jornada de compra, com conteúdo ilustrativo. Selecione uma imagem para abrir a tela em tamanho original.
+
+| Cardápio | Detalhe do prato | Carrinho | Pagamento | Histórico |
+| :---: | :---: | :---: | :---: | :---: |
+| <a href="docs/telas/cardapio.png"><img src="docs/telas/cardapio.png" alt="Cardápio com busca e filtros por categoria" width="92"></a> | <a href="docs/telas/detalhe-do-prato.png"><img src="docs/telas/detalhe-do-prato.png" alt="Detalhe do tutu à mineira com descrição e campo de observações" width="137"></a> | <a href="docs/telas/carrinho.png"><img src="docs/telas/carrinho.png" alt="Carrinho com seletor de quantidade e resumo do pedido" width="137"></a> | <a href="docs/telas/pagamento.png"><img src="docs/telas/pagamento.png" alt="Pagamento sem cartão cadastrado, com opção de adicionar um cartão" width="137"></a> | <a href="docs/telas/historico.png"><img src="docs/telas/historico.png" alt="Histórico com exemplo de pedido em andamento" width="137"></a> |
+
 ## Funcionalidades
 
 | Área | Implementação no aplicativo |
@@ -71,3 +79,4 @@ O projeto reuniu design de interface, modelagem conceitual de dados e integraç�
 - Riquelme Viana
 - Guilherme Gonçalves
 - Caio Moura
+- Ebenezer Marcelo
