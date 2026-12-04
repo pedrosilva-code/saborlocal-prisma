@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '/backend/schema/structs/index.dart';
+
 import '/flutter_flow/flutter_flow_util.dart';
 
 import '/index.dart';
@@ -38,12 +40,12 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
               builder: (context) => Container(
                 color: Colors.transparent,
                 child: Image.asset(
-                  'assets/images/iPhone_14_&_15_Pro_Max_-_1.png',
+                  'assets/images/Tela_inicial_rstica_do_Sabor_Local.png',
                   fit: BoxFit.cover,
                 ),
               ),
             )
-          : PaginaPrincipalWidget(),
+          : ATelaLoginWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
@@ -53,32 +55,81 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
                   builder: (context) => Container(
                     color: Colors.transparent,
                     child: Image.asset(
-                      'assets/images/iPhone_14_&_15_Pro_Max_-_1.png',
+                      'assets/images/Tela_inicial_rstica_do_Sabor_Local.png',
                       fit: BoxFit.cover,
                     ),
                   ),
                 )
-              : PaginaPrincipalWidget(),
+              : ATelaLoginWidget(),
         ),
         FFRoute(
-          name: PaginaPrincipalWidget.routeName,
-          path: PaginaPrincipalWidget.routePath,
-          builder: (context, params) => PaginaPrincipalWidget(),
+          name: ATelaLoginWidget.routeName,
+          path: ATelaLoginWidget.routePath,
+          builder: (context, params) => ATelaLoginWidget(),
         ),
         FFRoute(
-          name: TelaCadastroWidget.routeName,
-          path: TelaCadastroWidget.routePath,
-          builder: (context, params) => TelaCadastroWidget(),
+          name: BTelaCadastroWidget.routeName,
+          path: BTelaCadastroWidget.routePath,
+          builder: (context, params) => BTelaCadastroWidget(),
         ),
         FFRoute(
-          name: TelaValidacaoWidget.routeName,
-          path: TelaValidacaoWidget.routePath,
-          builder: (context, params) => TelaValidacaoWidget(),
+          name: CTelaValidacaoWidget.routeName,
+          path: CTelaValidacaoWidget.routePath,
+          builder: (context, params) => CTelaValidacaoWidget(),
         ),
         FFRoute(
-          name: TelaEnderecoWidget.routeName,
-          path: TelaEnderecoWidget.routePath,
-          builder: (context, params) => TelaEnderecoWidget(),
+          name: DTelaEnderecoWidget.routeName,
+          path: DTelaEnderecoWidget.routePath,
+          builder: (context, params) => DTelaEnderecoWidget(),
+        ),
+        FFRoute(
+          name: ETelaSucessoWidget.routeName,
+          path: ETelaSucessoWidget.routePath,
+          builder: (context, params) => ETelaSucessoWidget(),
+        ),
+        FFRoute(
+          name: FTelaMenuWidget.routeName,
+          path: FTelaMenuWidget.routePath,
+          builder: (context, params) => FTelaMenuWidget(),
+        ),
+        FFRoute(
+          name: GTelaDetalhesProdutoWidget.routeName,
+          path: GTelaDetalhesProdutoWidget.routePath,
+          builder: (context, params) => GTelaDetalhesProdutoWidget(
+            produto: params.getParam(
+              'produto',
+              ParamType.JSON,
+            ),
+          ),
+        ),
+        FFRoute(
+          name: HTelaCarrinhoWidget.routeName,
+          path: HTelaCarrinhoWidget.routePath,
+          builder: (context, params) => HTelaCarrinhoWidget(),
+        ),
+        FFRoute(
+          name: ITelaPagamentoWidget.routeName,
+          path: ITelaPagamentoWidget.routePath,
+          builder: (context, params) => ITelaPagamentoWidget(
+            indexCartao: params.getParam(
+              'indexCartao',
+              ParamType.int,
+            ),
+            pedidoId: params.getParam(
+              'pedidoId',
+              ParamType.int,
+            ),
+          ),
+        ),
+        FFRoute(
+          name: JTelaHistoricoPedidosWidget.routeName,
+          path: JTelaHistoricoPedidosWidget.routePath,
+          builder: (context, params) => JTelaHistoricoPedidosWidget(),
+        ),
+        FFRoute(
+          name: KTelaPerfilWidget.routeName,
+          path: KTelaPerfilWidget.routePath,
+          builder: (context, params) => KTelaPerfilWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -150,6 +201,7 @@ class FFParameters {
     String paramName,
     ParamType type, {
     bool isList = false,
+    StructBuilder<T>? structBuilder,
   }) {
     if (futureParamValues.containsKey(paramName)) {
       return futureParamValues[paramName];
@@ -167,6 +219,7 @@ class FFParameters {
       param,
       type,
       isList,
+      structBuilder: structBuilder,
     );
   }
 }
@@ -216,6 +269,10 @@ class FFRoute {
                     duration: transitionInfo.duration,
                     reverseDuration: transitionInfo.duration,
                     alignment: transitionInfo.alignment,
+                    curve: transitionInfo.transitionType ==
+                            PageTransitionType.scale
+                        ? const Interval(0.0, 0.5)
+                        : Curves.linear,
                     child: child,
                   ).buildTransitions(
                     context,
